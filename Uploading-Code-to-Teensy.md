@@ -11,6 +11,12 @@ https://github.com/micro-ROS/micro_ros_arduino
 
 On Arduino, go to Sketch > Include Library > Add .ZIP Library and include the microROS library.
 
+# Patch Teensyduino
+Before we can compile/upload code, we need to make some fixes. First, locate your Teensyduino Path. In my case, it was `C:\Users\johnn\AppData\Local\Arduino15\packages\teensy`
+
+In that folder, go to hardware > avr > 1.58.1 (or whatever version you have) and replace the contents of platform.txt with the following:\
+[raw.githubusercontent.com/micro-ROS/micro_ros_arduino/iron/extras/patching_boards/platform_teensy.txt](https://raw.githubusercontent.com/micro-ROS/micro_ros_arduino/iron/extras/patching_boards/platform_teensy.txt)
+
 
 
 

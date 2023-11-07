@@ -7,7 +7,7 @@ Then go to Tools > Board > Boards Manager, search for "Teensy" and install packa
 
 # Setting up micro-ROS
 Download the zip folder for microROS Arduino:
-https://github.com/micro-ROS/micro_ros_arduino
+https://github.com/micro-ROS/micro_ros_arduino/tree/humble
 
 On Arduino, go to Sketch > Include Library > Add .ZIP Library and include the microROS library.
 

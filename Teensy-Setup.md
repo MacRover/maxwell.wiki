@@ -11,6 +11,12 @@ https://github.com/micro-ROS/micro_ros_arduino/tree/humble
 
 On Arduino, go to Sketch > Include Library > Add .ZIP Library and include the microROS library.
 
+Additional libraries to install:
+* https://github.com/vjmuzik/NativeEthernet
+* https://github.com/vjmuzik/FNET
+* https://github.com/sparkfun/SparkFun_u-blox_GNSS_Arduino_Library
+* https://github.com/sparkfun/SparkFun_ICM-20948_ArduinoLibrary
+
 # Patch Teensyduino
 Before we can compile/upload code, we need to make some fixes. First, locate your Teensyduino Path. In my case, it was `C:\Users\johnn\AppData\Local\Arduino15\packages\teensy`
 

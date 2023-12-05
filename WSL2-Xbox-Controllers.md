@@ -1,0 +1,49 @@
+# usbipd-win
+
+Install usbipd on your Windows machine: https://github.com/dorssel/usbipd-win
+
+There are provided instructions in the repo but to sum it up, open up a command prompt / powershell and run the command:
+
+```
+winget install usbipd
+```
+On WSL, run:
+```
+sudo apt install linux-tools-virtual hwdata
+sudo update-alternatives --install /usr/local/bin/usbip usbip `ls /usr/lib/linux-tools/*/usbip | tail -n1` 20
+```
+Then run the following and check if it works. If all goes well, you will get an output of all USB devices connected to your computer.
+```
+usbipd list
+```
+# Connect Xbox Controller to WSL2
+Before connecting, we need to share devices. `<BUSID>` is the bus id of the Xbox controller which can be found by running `usbipd list`.
+```
+usbipd bind --force --busid <BUSID>
+```
+To connect a controller to your WSL:
+```
+usbipd wsl attach --busid <BUSID>
+```
+You can check if it is successful by running:
+```
+usbipd wsl list
+```
+The Xbox controller should say that it is attached to your WSL.
+
+# Udev Rules
+Reading controller input requires sudo permissions by default. We'll need to write a rule to automatically give an input device root access. in WSL, navigate to `/etc/udev/rules.d`
+```
+cd /etc/udev/rules.d
+```
+Then, we need to create a file for the udev rule. You can name it however you like, but there is a conventional format you should follow. In my case, I named my rule `71-inputs.rules`
+```
+sudo touch 71-inputs.rules
+```
+Add udev rule using the following command:
+```
+sudo bash -c "echo 'SUBSYSTEM==\"input\", MODE=\"0666\"' >> 71-inputs.rules"
+```
+You can specify which devices get certain permissions. For simplicity's sake, `SUBSYSTEM=="input", MODE="0666"` makes all input devices have read/write permissions. 
+
+

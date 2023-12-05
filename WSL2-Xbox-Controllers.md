@@ -50,6 +50,17 @@ Reload udev rules:
 ```
 sudo udevadm control --reload-rules && sudo udevadm trigger
 ```
+### Udev rules not working?
+Run the following command:
+```
+cd /etc/ && sudo bash -c "echo -e '[boot]\nsystemd=true' >> wsl.conf"
+```
+Shutdown your WSL client from PowerShell via `wsl --shutdown`
+
+If that doesn't work, you can always do it manually:
+```
+sudo chmod 666 /dev/input/event0
+```
 
 # Testing with ROS
 

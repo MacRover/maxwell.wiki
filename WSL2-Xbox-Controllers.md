@@ -12,7 +12,7 @@ On WSL, run:
 sudo apt install linux-tools-virtual hwdata
 sudo update-alternatives --install /usr/local/bin/usbip usbip `ls /usr/lib/linux-tools/*/usbip | tail -n1` 20
 ```
-Then run the following and check if it works. If all goes well, you will get an output of all USB devices connected to your computer.
+Then run the following and check if it works. If all goes well, you will get a list of all USB devices connected to your computer.
 ```
 usbipd list
 ```
@@ -46,4 +46,17 @@ sudo bash -c "echo 'SUBSYSTEM==\"input\", MODE=\"0666\"' >> 71-inputs.rules"
 ```
 You can specify which devices get certain permissions. For simplicity's sake, `SUBSYSTEM=="input", MODE="0666"` makes all input devices have read/write permissions. 
 
+Reload udev rules:
+```
+sudo udevadm control --reload-rules && sudo udevadm trigger
+```
 
+# Testing with ROS
+
+Check if the controller works with ROS 2:
+```
+ros2 run joy joy_enumerate_devices
+```
+If it does, you should see the Xbox controller as part of the output.
+
+You're all good to go!

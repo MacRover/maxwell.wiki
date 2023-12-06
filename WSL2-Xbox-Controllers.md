@@ -1,5 +1,5 @@
 # Custom Kernel
-Before we can even connect an Xbox controller to WSL, we'll need to compile a custom kernel for gamepad support (disabled by default).
+Before we can even connect an Xbox controller to WSL, we'll need to change to a custom kernel that supports gamepads (disabled by default).
 
 On cmd:
 ```

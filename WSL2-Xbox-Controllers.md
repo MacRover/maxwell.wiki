@@ -1,8 +1,27 @@
+# Custom Kernel
+Before we can even connect an Xbox controller to WSL, we'll need to compile a custom kernel for gamepad support (disabled by default).
+
+On cmd:
+```
+git clone https://github.com/chosterto/WSL-CONFIGS.git
+```
+Then go to `C:\Users\<USERNAME>` and create a `.wslconfig` file if it doesn't already exist. Add the following lines into `.wslconfig`:
+```
+[wsl2]
+kernel={DIR_TO_WSL-CONFIGS}\\kernel-xpad\\bzImage
+```
+`{DIR_TO_WSL-CONFIGS}` is the path to `WSL-CONFIGS`.
+
+Then on cmd again, run:
+```
+wsl --shutdown
+```
+
 # usbipd-win
 
 Install usbipd on your Windows machine: https://github.com/dorssel/usbipd-win
 
-There are provided instructions in the repo but to sum it up, open up a command prompt / powershell and run the command:
+There are provided instructions in the repo but to sum it up, open up a command prompt / PowerShell and run the command:
 
 ```
 winget install usbipd

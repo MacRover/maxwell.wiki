@@ -26,14 +26,14 @@ There are provided instructions in the repo but to sum it up, open up a command 
 ```
 winget install usbipd
 ```
+Then run the following and check if it works. If all goes well, you will get a list of all USB devices connected to your computer.
+```
+usbipd list
+```
 On WSL, run:
 ```
 sudo apt install linux-tools-virtual hwdata
 sudo update-alternatives --install /usr/local/bin/usbip usbip `ls /usr/lib/linux-tools/*/usbip | tail -n1` 20
-```
-Then run the following and check if it works. If all goes well, you will get a list of all USB devices connected to your computer.
-```
-usbipd list
 ```
 # Connect Xbox Controller to WSL2
 Before connecting, we need to share devices. `<BUSID>` is the bus id of the Xbox controller which can be found by running `usbipd list`.

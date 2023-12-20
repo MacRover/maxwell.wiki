@@ -1,9 +1,17 @@
 # Download opencv and opencv extra modules
-Clone opencv from public github repo
-```
-git clone https://github.com/opencv/opencv.git
-git clone https://github.com/opencv/opencv_contrib.git
-```
+1. Clone opencv from public github repo
+   ```
+   git clone https://github.com/opencv/opencv.git
+   git clone https://github.com/opencv/opencv_contrib.git
+   ```
+2. Checkout release tags of opencv and opencv_contrib
+   ```
+   cd opencv
+   git checkout 4.8.1
+   cd ../opencv_contrib
+   git checkout 4.8.1
+   cd ..
+   ```
 
 # Configure build
 1. Create build dir for opencv

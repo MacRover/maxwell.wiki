@@ -1,7 +1,7 @@
 # Install Teensyduino
 On Arduino IDE, navigate to Files > Preferences. Paste this link into additional boards manager:
 
-`https://www.pjrc.com/teensy/package_teensy_index.json`
+`https://www.pjrc.com/teensy/package_teensy_bz2_index.json`
 
 Then go to Tools > Board > Boards Manager, search for "Teensy" and install package.
 

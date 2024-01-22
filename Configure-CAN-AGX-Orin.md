@@ -40,7 +40,7 @@
 
 To bring a socketCAN device online (`can0` in this example), you need to run the following commands:
 ```
-sudo ip link set can0 type can bitrate 500000 sample-point 87.5 tq 125 prop-seg 0 phase-seg1 13 phase-seg2 2 sjw 1
+sudo ip link set can0 type can bitrate 500000 sample-point 0.875 tq 125 prop-seg 0 phase-seg1 13 phase-seg2 2 sjw 1
 sudo ip link set up can0
 ```
 

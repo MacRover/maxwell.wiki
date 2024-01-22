@@ -40,7 +40,7 @@
 
 To bring a socketCAN device online (`can0` in this example), you need to run the following commands:
 ```
-sudo ip link set can0 type can bitrate 500000
+sudo ip link set can0 type can tq 125 prop-seg 0 phase-seg1 13 phase-seg2 2 sjw 1
 sudo ip link set up can0
 ```
 
@@ -59,7 +59,11 @@ These instructions will bring all can devices online at boot
    Name=can*
    
    [CAN]
-   BitRate=500K
+   TimeQuantaNSec=125
+   PropagationSegment=0
+   PhaseBufferSegment1=13
+   PhaseBufferSegment2=2
+   SyncJumpWidth=1
    ```
 
 3. Enable systemd-networkd
@@ -117,3 +121,5 @@ https://www.cyberciti.biz/faq/linux-how-to-load-a-kernel-module-automatically-at
 https://askubuntu.com/questions/439613/automatically-bring-up-socketcan-network-interfaces-on-boot-can0
 
 https://github.com/linux-can/can-utils/issues/68#issuecomment-584505426
+
+https://www.freedesktop.org/software/systemd/man/latest/systemd.network.html#[CAN]%20Section%20Options

@@ -18,6 +18,11 @@ Additional libraries to install:
 * https://github.com/sparkfun/SparkFun_ICM-20948_ArduinoLibrary
 * https://github.com/stm32duino/LSM6DSR
 
+## micro-ROS Agent
+micro-ROS Agent must be installed on the Jetson to communicate with the Teensy. 
+
+Instructions to build the package: https://github.com/micro-ROS/micro_ros_setup?tab=readme-ov-file#building
+
 # Patch Teensyduino
 Before we can compile/upload code, we need to make some fixes. First, locate your Teensyduino Path. In my case, it was `C:\Users\johnn\AppData\Local\Arduino15\packages\teensy`
 

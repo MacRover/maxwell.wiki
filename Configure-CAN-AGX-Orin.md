@@ -40,7 +40,7 @@
 
 To bring a socketCAN device online (`can0` in this example), you need to run the following commands:
 ```
-sudo ip link set can0 type can sample-point 0.875 tq 125 prop-seg 0 phase-seg1 13 phase-seg2 2 sjw 1
+sudo ip link set can0 type can bitrate 1000000 sample-point 0.889 prop-seg 0 phase-seg1 15 phase-seg2 2 sjw 2
 sudo ip link set up can0
 ```
 
@@ -59,12 +59,12 @@ These instructions will bring all can devices online at boot
    Name=can*
    
    [CAN]
-   SamplePoint=87.5
-   TimeQuantaNSec=125
+   SamplePoint=88.9
+   BitRate=1000000
    PropagationSegment=0
-   PhaseBufferSegment1=13
+   PhaseBufferSegment1=15
    PhaseBufferSegment2=2
-   SyncJumpWidth=1
+   SyncJumpWidth=2
    ```
 
 3. Enable systemd-networkd

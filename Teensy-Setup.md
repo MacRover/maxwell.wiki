@@ -7,16 +7,21 @@ Then go to Tools > Board > Boards Manager, search for "Teensy" and install packa
 
 # Setting up micro-ROS / Libraries
 Download the zip folder for microROS Arduino:
-https://github.com/micro-ROS/micro_ros_arduino/tree/humble
+https://github.com/micro-ROS/micro_ros_arduino/tree/iron
 
 On Arduino, go to Sketch > Include Library > Add .ZIP Library and include the microROS library.
 
 Additional libraries to install:
+### Ethernet
 * https://github.com/vjmuzik/NativeEthernet
 * https://github.com/vjmuzik/FNET
+### GPS
 * https://github.com/sparkfun/SparkFun_u-blox_GNSS_Arduino_Library
+### IMU
 * https://github.com/sparkfun/SparkFun_ICM-20948_ArduinoLibrary
 * https://github.com/stm32duino/LSM6DSR
+### TSB
+* https://github.com/adafruit/Adafruit_MCP9600/tree/master
 
 ## micro-ROS Agent
 micro-ROS Agent must be installed on the Jetson to communicate with the Teensy. 

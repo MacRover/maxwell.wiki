@@ -32,11 +32,19 @@ micro-ROS Agent must be installed on the Jetson to communicate with the Teensy.
 Instructions to build the package: https://github.com/micro-ROS/micro_ros_setup?tab=readme-ov-file#building
 
 # Patch Teensyduino
+## Windows
 Before we can compile/upload code, we need to make some fixes. First, locate your Teensyduino Path. In my case, it was `C:\Users\johnn\AppData\Local\Arduino15\packages\teensy`
 
 In that folder, go to hardware > avr > 1.58.1 (or whatever version you have) and replace the contents of platform.txt with the following:\
 [raw.githubusercontent.com/micro-ROS/micro_ros_arduino/iron/extras/patching_boards/platform_teensy.txt](https://raw.githubusercontent.com/micro-ROS/micro_ros_arduino/iron/extras/patching_boards/platform_teensy.txt)
 
+## Linux
+```bash
+export TEENSYDUINO_VERSION=[Your Teensyduino library version, e.g: 1.58.0]
+export ARDUINO_PATH=[Your Arduino + Teensyduino path]
+cd $ARDUINO_PATH/hardware/avr/$TEENSYDUINO_VERSION/
+curl https://raw.githubusercontent.com/micro-ROS/micro_ros_arduino/main/extras/patching_boards/platform_teensy.txt > platform.txt
+```
 
 
 

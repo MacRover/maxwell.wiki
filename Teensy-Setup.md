@@ -6,7 +6,7 @@ On Arduino IDE, navigate to Files > Preferences. Paste this link into additional
 Then go to Tools > Board > Boards Manager, search for "Teensy" and install package.
 
 # Setting up micro-ROS / Libraries
-Download the zip folder for microROS Arduino:
+Download the zip folder for microROS Iron Arduino:
 https://github.com/micro-ROS/micro_ros_arduino/tree/iron
 
 On Arduino, go to Sketch > Include Library > Add .ZIP Library and include the microROS library.
@@ -22,6 +22,9 @@ Additional libraries to install:
 * https://github.com/stm32duino/LSM6DSR
 ### TSB
 * https://github.com/adafruit/Adafruit_MCP9600/tree/master
+* https://github.com/adafruit/Adafruit_BusIO/tree/master
+### LoRa
+* https://github.com/jgromes/RadioLib
 
 ## micro-ROS Agent
 micro-ROS Agent must be installed on the Jetson to communicate with the Teensy. 

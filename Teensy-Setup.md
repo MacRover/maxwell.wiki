@@ -43,7 +43,7 @@ In that folder, go to hardware > avr > 1.58.1 (or whatever version you have) and
 export TEENSYDUINO_VERSION=[Your Teensyduino library version, e.g: 1.58.0]
 export ARDUINO_PATH=[Your Arduino + Teensyduino path]
 cd $ARDUINO_PATH/hardware/avr/$TEENSYDUINO_VERSION/
-curl https://raw.githubusercontent.com/micro-ROS/micro_ros_arduino/main/extras/patching_boards/platform_teensy.txt > platform.txt
+curl https://raw.githubusercontent.com/micro-ROS/micro_ros_arduino/iron/extras/patching_boards/platform_teensy.txt > platform.txt
 ```
 
 

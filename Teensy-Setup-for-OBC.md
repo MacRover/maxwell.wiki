@@ -6,7 +6,7 @@ On Arduino IDE, navigate to Files > Preferences. Paste this link into additional
 Then go to Tools > Board > Boards Manager, search for "Teensy" and install package.
 
 # Setting up micro-ROS / Libraries
-Download the zip folder for microROS Iron Arduino:
+Download the zip folder for microROS Humble Arduino:
 https://github.com/micro-ROS/micro_ros_arduino/tree/humble
 
 On Arduino, go to Sketch > Include Library > Add .ZIP Library and include the microROS library.

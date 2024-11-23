@@ -7,7 +7,7 @@ Then go to Tools > Board > Boards Manager, search for "Teensy" and install packa
 
 # Setting up micro-ROS / Libraries
 Download the zip folder for microROS Iron Arduino:
-https://github.com/micro-ROS/micro_ros_arduino/tree/iron
+https://github.com/micro-ROS/micro_ros_arduino/tree/humble
 
 On Arduino, go to Sketch > Include Library > Add .ZIP Library and include the microROS library.
 
@@ -43,7 +43,7 @@ In that folder, go to hardware > avr > 1.58.1 (or whatever version you have) and
 export TEENSYDUINO_VERSION=[Your Teensyduino library version, e.g: 1.58.0]
 export ARDUINO_PATH=[Your Arduino + Teensyduino path]
 cd $ARDUINO_PATH/hardware/avr/$TEENSYDUINO_VERSION/
-curl https://raw.githubusercontent.com/micro-ROS/micro_ros_arduino/iron/extras/patching_boards/platform_teensy.txt > platform.txt
+curl https://raw.githubusercontent.com/micro-ROS/micro_ros_arduino/humble/extras/patching_boards/platform_teensy.txt > platform.txt
 ```
 
 
